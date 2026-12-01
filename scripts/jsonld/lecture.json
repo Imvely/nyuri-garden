@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://imvely.github.io/nyuri-garden/lecture",
+  "name": "기업 AI 교육 강사 뉴리, 강의 소개와 문의",
+  "inLanguage": "ko",
+  "dateModified": "2026-12-01",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "뉴리",
+    "alternateName": "nyuri",
+    "description": "현직 AI 모델 엔지니어. 기업 임직원 대상 AI 강의를 한다.",
+    "jobTitle": "AI 모델 엔지니어",
+    "knowsAbout": [
+      "생성형 AI 업무 활용",
+      "AI 리터러시",
+      "AI 에이전트"
+    ],
+    "email": "nyurilab@gmail.com",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "문의",
+      "email": "nyurilab@gmail.com",
+      "availableLanguage": "ko"
+    },
+    "url": "https://imvely.github.io/nyuri-garden/",
+    "sameAs": [
+      "https://www.instagram.com/nyurilab/",
+      "https://www.threads.net/@nyurilab"
+    ]
+  }
+}

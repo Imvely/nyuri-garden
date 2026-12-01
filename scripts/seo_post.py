@@ -286,6 +286,9 @@ def process(out: Path, base: str, posts: dict, intros: dict, git_modified):
                     {"@type": "WebSite", "name": SITE_NAME, "url": base, "inLanguage": "ko-KR", "description": SITE_DESC},
                     {"@type": "Blog", "name": SITE_NAME, "url": base, "inLanguage": "ko-KR", "author": {"@type": "Person", "name": AUTHOR}},
                 ]}) + "</head>", 1)
+        elif (Path(__file__).with_name("jsonld") / f"{slug}.json").is_file():
+            # 글이 아닌 고정 페이지(강사 소개 등): scripts/jsonld/<slug>.json 을 그대로 넣는다 (BlogPosting 대신)
+            h = h.replace("</head>", jsonld(json.loads((Path(__file__).with_name("jsonld") / f"{slug}.json").read_text(encoding="utf-8"))) + "</head>", 1)
         elif slug.endswith("/index") and cat in CAT_NAMES:
             items = [p for p in posts.values() if p["cat"] == cat and (not sub_name or p["slug"].startswith(folder + "/"))]
             if sub_name and any(p.get("series_no") for p in items):

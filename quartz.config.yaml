@@ -236,6 +236,7 @@ plugins:
     options:
       links:
         GitHub: https://github.com/Imvely/nyuri-garden
+        강의 소개와 문의: https://imvely.github.io/nyuri-garden/lecture
     layout:
       position: footer
       priority: 50
