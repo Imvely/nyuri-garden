@@ -131,6 +131,6 @@
     "prettier": "^3.8.1",
     "satori": "^0.12.2",
     "tsx": "^4.21.0",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   }
 }
